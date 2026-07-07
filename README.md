@@ -1,0 +1,1 @@
+Interactive Power BI dashboard tracking a 19.0% attrition rate across 3 departments (63 employees, 12 attrited). Includes drill-through analysis by job role, age group, salary slab, education, and tenure using DAX measures.
